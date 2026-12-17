@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SAMO.DEAR.SYRIAN | S.D.S Global Studio</title>
+<link href="https://googleapis.com/css2?family=Cairo:wght@600;700&family=Cinzel:wght@700;900&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+:root{--bg-dark:#090606;--card-bg:rgba(24,15,13,0.82);--gold:#f5b942;--fire-orange:#ff5100;--fire-red:#b81d00;--text-light:#f4f1ea;--text-muted:#c7bdb5}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background-color:var(--bg-dark);background-image:radial-gradient(circle at 50% 12%,rgba(255,81,0,0.25) 0%,transparent 45%),radial-gradient(circle at 50% 85%,rgba(245,185,66,0.12) 0%,transparent 50%),linear-gradient(180deg,#0d0706 0%,#050404 100%);color:var(--text-light);font-family:'Montserrat',sans-serif;min-height:100vh;display:flex;justify-content:center;align-items:center;padding:25px 15px;overflow-x:hidden}
+.embers{position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:0;background-image:radial-gradient(2px 2px at 20% 30%,rgba(255,140,0,0.5),transparent),radial-gradient(2px 2px at 75% 20%,rgba(245,185,66,0.5),transparent),radial-gradient(3px 3px at 40% 70%,rgba(255,60,0,0.4),transparent),radial-gradient(2px 2px at 85% 80%,rgba(255,180,50,0.5),transparent);background-size:300px 300px;animation:floatEmbers 18s linear infinite}
+@keyframes floatEmbers{0%{transform:translateY(0)}100%{transform:translateY(-300px)}}
+.container{position:relative;z-index:1;width:100%;max-width:540px;background:var(--card-bg);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(245,185,66,0.32);border-radius:26px;padding:36px 22px 28px;text-align:center;box-shadow:0 20px 60px rgba(0,0,0,0.88),0 0 35px rgba(255,81,0,0.16);animation:fadeIn 1s ease-out}
+@keyframes fadeIn{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+.studio-badge{display:inline-block;font-size:0.72rem;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:var(--gold);background:rgba(245,185,66,0.1);border:1px solid rgba(245,185,66,0.35);padding:5px 14px;border-radius:50px;margin-bottom:18px}
+.logo-wrapper{position:relative;width:155px;height:155px;margin:0 auto 18px;border-radius:50%;padding:5px;background:linear-gradient(135deg,var(--gold),var(--fire-orange),var(--fire-red));box-shadow:0 0 30px rgba(255,81,0,0.55);animation:pulseGlow 3.5s infinite alternate}
+@keyframes pulseGlow{0%{box-shadow:0 0 22px rgba(255,81,0,0.45);transform:scale(1)}100%{box-shadow:0 0 42px rgba(245,185,66,0.75);transform:scale(1.03)}}
+.logo-wrapper img{width:100%;height:100%;object-fit:cover;border-radius:50%;background-color:#140806;display:block}
+.brand-acronym{font-family:'Cinzel',serif;font-size:2.2rem;font-weight:900;letter-spacing:5px;background:linear-gradient(to right,#fff4d4,var(--gold),var(--fire-orange));-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:4px}
+.brand-name{font-family:'Cinzel',serif;font-size:1.05rem;font-weight:700;letter-spacing:3px;color:var(--text-light);opacity:0.94;margin-bottom:4px}
+.studio-sub{font-size:0.8rem;font-weight:600;letter-spacing:2px;color:var(--gold);margin-bottom:16px}
+.divider{height:2px;width:85px;margin:0 auto 20px;background:linear-gradient(90deg,transparent,var(--gold),var(--fire-orange),transparent)}
+.bio-box{background:rgba(0,0,0,0.42);border:1px solid rgba(255,255,255,0.06);border-radius:18px;padding:18px 16px;margin-bottom:24px;line-height:1.75;font-size:0.92rem;color:var(--text-muted)}
+.bio-box strong{color:var(--gold);font-weight:600}
+.tags{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:14px}
+.tag{font-size:0.73rem;font-weight:600;padding:5px 11px;border-radius:20px;background:rgba(255,81,0,0.14);border:1px solid rgba(245,185,66,0.3);color:#ffd88a}
+.follow-title{font-size:0.84rem;text-transform:uppercase;letter-spacing:2.5px;color:var(--gold);margin-bottom:14px;font-weight:700}
+.links-list{display:flex;flex-direction:column;gap:12px}
+.social-btn{display:flex;align-items:center;justify-content:space-between;padding:14px 20px;border-radius:15px;text-decoration:none;color:#fff;font-weight:600;font-size:0.96rem;background:linear-gradient(135deg,rgba(35,22,18,0.92),rgba(20,12,10,0.96));border:1px solid rgba(245,185,66,0.28);transition:all 0.3s ease}
+.social-btn i.platform-icon{font-size:1.3rem;width:28px;text-align:center;color:var(--gold);transition:transform 0.3s ease}
+.social-btn span{flex-grow:1;text-align:center;letter-spacing:0.6px}
+.social-btn i.arrow-icon{font-size:0.88rem;opacity:0.65;transition:transform 0.3s ease,opacity 0.3s ease}
+.social-btn:hover{transform:translateY(-3px);border-color:var(--gold);background:linear-gradient(135deg,rgba(255,81,0,0.3),rgba(245,185,66,0.2));box-shadow:0 8px 25px rgba(255,81,0,0.32)}
+.social-btn:hover i.platform-icon{transform:scale(1.18);color:#fff}
+.social-btn:hover i.arrow-icon{transform:translateX(4px);opacity:1}
+.footer{margin-top:28px;padding-top:18px;border-top:1px solid rgba(245,185,66,0.18);text-align:center}
+.copyright-ar{font-family:'Cairo',sans-serif;font-size:0.83rem;font-weight:700;color:#d6ccc2;direction:rtl;line-height:1.7;margin-bottom:10px}
+.copyright-ar span{color:var(--gold)}
+.copyright-en{font-size:0.76rem;font-weight:600;letter-spacing:0.7px;color:#9e948c}
+.copyright-en strong{color:var(--gold)}
+</style>
+</head>
+<body>
+<div class="embers"></div>
+<main class="container">
+<div class="studio-badge">S.D.S Global Studio</div>
+<div class="logo-wrapper"><img src="logo.png" alt="SAMO.DEAR.SYRIAN S.D.S Global Studio Logo"></div>
+<h1 class="brand-acronym">S.D.S</h1>
+<h2 class="brand-name">SAMO.DEAR.SYRIAN</h2>
+<div class="studio-sub">S.D.S Global Studio</div>
+<div class="divider"></div>
+<div class="bio-box">
+Welcome to the official digital hub of <strong>S.D.S Global Studio</strong> — founded and led by <strong>SAMO.DEAR.SYRIAN (S.D.S)</strong>. We are a premier creative team specializing in <strong>digital marketing, high-impact product promotions, and online advertising</strong>. Alongside commercial campaigns, we craft heartfelt quotes, inspiring thoughts, engaging stories, and unmatched photo &amp; video productions branded with our signature <strong>S.D.S Global Studio</strong> identity.
+<div class="tags">
+<span class="tag">S.D.S Global Studio</span>
+<span class="tag">Digital Marketing</span>
+<span class="tag">Pro Video &amp; Story Design</span>
+<span class="tag">Quotes &amp; Inspiration</span>
+</div>
+</div>
+<p class="follow-title">Follow Our Official Platforms</p>
+<div class="links-list">
+<a href="https://facebook.com/SAMO.DEAR.SYRIAN" target="_blank" rel="noopener" class="social-btn"><i class="fab fa-facebook-f platform-icon"></i><span>Facebook Official</span><i class="fas fa-chevron-right arrow-icon"></i></a>
+<a href="https://instagram.com/S.D.SYRIAN" target="_blank" rel="noopener" class="social-btn"><i class="fab fa-instagram platform-icon"></i><span>Instagram (@S.D.SYRIAN)</span><i class="fas fa-chevron-right arrow-icon"></i></a>
+<a href="https://youtube.com/@samo.dear.syrian" target="_blank" rel="noopener" class="social-btn"><i class="fab fa-youtube platform-icon"></i><span>YouTube Channel</span><i class="fas fa-chevron-right arrow-icon"></i></a>
+<a href="https://x.com/S_D_SYRIAN" target="_blank" rel="noopener" class="social-btn"><i class="fab fa-x-twitter platform-icon"></i><span>X (Twitter) Official</span><i class="fas fa-chevron-right arrow-icon"></i></a>
+</div>
+<footer class="footer">
+<p class="copyright-ar">جميع حقوق الطباعة والنشر محفوظة ومخزنة لدى مكتبة (<span>S.D.S Global Studio</span>)</p>
+<p class="copyright-en">© 2011–2026 <strong>SAMO.DEAR.SYRIAN (S.D.S™)</strong>. All Rights Reserved.</p>
+</footer>
+</main>
+</body>
+</html>
