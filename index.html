@@ -209,48 +209,6 @@ a.tag:hover { background: var(--gold); color: #090606; transform: translateY(-2p
 .quick-contact-bar a:hover {
   color: #fff4d4;
 }
-  /* نبض هادئ للعبارة المختصرة */
-.explore-hint {
-  font-family: 'Tajawal', sans-serif;
-  font-size: 0.92rem;
-  font-weight: 700;
-  color: #ffd166;
-  margin: 16px 0 6px;
-  direction: rtl;
-  animation: calmPulse 3s infinite ease-in-out;
-}
-@keyframes calmPulse {
-  0%, 100% { opacity: 0.8; transform: scale(1); }
-  50% { opacity: 1; transform: scale(1.03); text-shadow: 0 0 10px rgba(245, 185, 66, 0.55); }
-}
-/* حركة اليد التفاعلية (تلويح يمين يسار ثم إشارة للأسفل) */
-.gif-pointer-box {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 8px;
-  margin: 4px 0 12px;
-  font-size: 1.45rem;
-}
-.hand-wave {
-  display: inline-block;
-  transform-origin: 70% 70%;
-  animation: waveAndPoint 2.8s infinite ease-in-out;
-}
-.hand-down {
-  display: inline-block;
-  animation: bounceDown 1.4s infinite ease-in-out;
-}
-@keyframes waveAndPoint {
-  0%, 100% { transform: rotate(0deg); }
-  10%, 30% { transform: rotate(22deg); }
-  20%, 40% { transform: rotate(-18deg); }
-  50% { transform: rotate(0deg); }
-}
-@keyframes bounceDown {
-  0%, 100% { transform: translateY(0); }
-  50% { transform: translateY(6px); }
-}
 </style>
 </head>
 <body>
@@ -264,15 +222,20 @@ a.tag:hover { background: var(--gold); color: #090606; transform: translateY(-2p
 <div class="divider"></div>
 <div class="bio-box">
 Welcome to our official digital site - established and managed by <strong>SAMO DEAR SYRIAN</strong>. We are a multidisciplinary creative and tech team specializing in <strong>software &amp; technology, information security, digital marketing, and order delivery services</strong>. Alongside commercial solutions, we deliver global news updates, inspiring quotes, and distinctive video &amp; story productions.
-<div class="tags">
-  <a href="video.html" class="tag">Video Pro &amp; Story Design</a>
-  <a href="software.html" class="tag">Software &amp; Technology</a>
-  <a href="security.html" class="tag">Information Security</a>
-  <a href="quotes.html" class="tag">Quotes &amp; Inspiration</a>
-  <a href="news.html" class="tag">International News</a>
-  <a href="marketing.html" class="tag">Digital Marketing</a>
-  <a href="delivery.html" class="tag">Order Delivery</a>
+<div class="explore-hint">تصفّح أقسامنا وخدماتنا</div>
+<div class="gif-pointer-box">
+  <span class="hand-wave">👋</span>
+  <span>👀</span>
+  <span class="hand-down">👇</span>
 </div>
+<div class="tags">
+  <a href="video.html" class="tag"><span class="anim-icon">🎬</span>Video Pro &amp; Story Design</a>
+  <a href="software.html" class="tag"><span class="anim-icon">💻</span>Software &amp; Technology</a>
+  <a href="security.html" class="tag"><span class="anim-icon">🛡️</span>Information Security</a>
+  <a href="quotes.html" class="tag"><span class="anim-icon">✍️</span>Quotes &amp; Inspiration</a>
+  <a href="news.html" class="tag"><span class="anim-icon">🌍</span>International News</a>
+  <a href="marketing.html" class="tag"><span class="anim-icon">🚀</span>Digital Marketing</a>
+  <a href="delivery.html" class="tag"><span class="anim-icon">🚚</span>Order Delivery</a>
 </div>
 <p class="follow-title">Follow Our Official Platforms</p>
 <div class="links-list">
