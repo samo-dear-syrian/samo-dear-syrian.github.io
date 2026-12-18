@@ -256,6 +256,32 @@ a.tag {
   0% { border-color: rgba(245, 185, 66, 0.35); }
   100% { border-color: rgba(255, 165, 0, 0.85); box-shadow: 0 0 14px rgba(245, 185, 66, 0.35); }
 }
+  .smart-pointer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  font-size: 1.45rem;
+  margin: -6px 0 12px;
+}
+.morph-hand::after {
+  content: "👋";
+  display: inline-block;
+  animation: waveThenPointCycle 4s infinite ease-in-out;
+}
+@keyframes waveThenPointCycle {
+  0%   { content: "👋"; transform: rotate(0deg); }
+  10%  { content: "👋"; transform: rotate(22deg); }
+  20%  { content: "👋"; transform: rotate(-18deg); }
+  30%  { content: "👋"; transform: rotate(22deg); }
+  40%  { content: "👋"; transform: rotate(0deg); }
+  48%  { content: "👇"; transform: translateY(0); }
+  60%  { content: "👇"; transform: translateY(6px); }
+  72%  { content: "👇"; transform: translateY(0); }
+  84%  { content: "👇"; transform: translateY(6px); }
+  95%  { content: "👇"; transform: translateY(0); }
+  100% { content: "👋"; transform: rotate(0deg); }
+}
 </style>
 </head>
 <body>
@@ -270,8 +296,10 @@ a.tag {
 <div class="bio-box">
 Welcome to our official digital site - established and managed by <strong>SAMO DEAR SYRIAN</strong>. We are a multidisciplinary creative and tech team specializing in <strong>software &amp; technology, information security, digital marketing, and order delivery services</strong>. Alongside commercial solutions, we deliver global news updates, inspiring quotes, and distinctive video &amp; story productions.
 </div>
-  <div class="explore-hint">تصفّح أقسامنا وخدماتنا <span class="single-hand">👇</span></div>
-<div class="tags">
+<div class="explore-hint">تصفّح أقسامنا وخدماتنا</div>
+<div class="smart-pointer"><span>👀</span><span class="morph-hand"></span></div>
+</div>
+  <div class="tags">
   <a href="video.html" class="tag"><span class="anim-icon">🎬</span>Video Pro &amp; Story Design</a>
   <a href="software.html" class="tag"><span class="anim-icon">💻</span>Software &amp; Technology</a>
   <a href="security.html" class="tag"><span class="anim-icon">🛡️</span>Information Security</a>
