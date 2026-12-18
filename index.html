@@ -282,6 +282,14 @@ a.tag {
   95%  { content: "👇"; transform: translateY(0); }
   100% { content: "👋"; transform: rotate(0deg); }
 }
+  .blinking-eyes {
+  display: inline-block;
+  animation: eyeBlink 4s infinite ease-in-out;
+}
+@keyframes eyeBlink {
+  0%, 42%, 48%, 88%, 94%, 100% { transform: scaleY(1); }
+  45%, 91% { transform: scaleY(0.1); }
+}
 </style>
 </head>
 <body>
@@ -297,7 +305,7 @@ a.tag {
 Welcome to our official digital site - established and managed by <strong>SAMO DEAR SYRIAN</strong>. We are a multidisciplinary creative and tech team specializing in <strong>software &amp; technology, information security, digital marketing, and order delivery services</strong>. Alongside commercial solutions, we deliver global news updates, inspiring quotes, and distinctive video &amp; story productions.
 </div>
 <div class="explore-hint">تصفّح أقسامنا وخدماتنا</div>
-<div class="smart-pointer" dir="ltr"><span class="morph-hand"></span><span>👀</span></div>
+<div class="smart-pointer" dir="ltr"><span class="morph-hand"></span><span class="blinking-eyes">👀</span></div>
 </div>
   <div class="tags">
   <a href="video.html" class="tag"><span class="anim-icon">🎬</span>Video Pro &amp; Story Design</a>
