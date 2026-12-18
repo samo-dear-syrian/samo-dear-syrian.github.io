@@ -188,14 +188,17 @@ a.tag:hover { background: var(--gold); color: #090606; transform: translateY(-2p
   vertical-align: middle;
   box-shadow: 0 0 10px rgba(245, 185, 66, 0.55);
 }
-/* تنسيق سطر الاتصال السريع والرقم الرباعي في الخاتمة */
+/* تنسيق سطر الاتصال السريع والرقم الرباعي قبل الخاتمة */
 .quick-contact-bar {
-  margin-top: 8px;
-  font-size: 0.78rem;
+  margin: 10px 0 12px;
+  font-size: 0.65rem !important;
   font-weight: 600;
-  letter-spacing: 0.5px;
-  color: #c7bdb5;
-  line-height: 1.8;
+  letter-spacing: 0.2px;
+  white-space: nowrap;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
   direction: ltr;
 }
 .quick-contact-bar a {
@@ -205,11 +208,6 @@ a.tag:hover { background: var(--gold); color: #090606; transform: translateY(-2p
 }
 .quick-contact-bar a:hover {
   color: #fff4d4;
-  text-decoration: underline;
-}
-.quick-contact-bar .sep {
-  color: #7a7068;
-  margin: 0 6px;
 }
 </style>
 </head>
@@ -263,13 +261,12 @@ Welcome to our official digital site - established and managed by <strong>SAMO D
   <div>
     <span class="made-in-syria">🇸🇾 MADE IN SYRIA 🇸🇾</span>
   </div>
-  <p class="copyright-en">© 2011–2026 <strong>SAMO.DEAR.SYRIAN (S.D.S™)</strong> — Syria, Damascus. All Rights Reserved.</p>
-<div class="quick-contact-bar">
+  <div class="quick-contact-bar">
   <a href="tel:+963941443941">📞 +963941443941</a>
-  <span class="sep">-</span>
   <a href="tel:+9634444">☎️ +9634444</a>
-  <span class="sep">/</span>
   <a href="mailto:samo_dear@live.com">📧 samo_dear@live.com</a>
+</div>
+<p class="copyright-en">© 2011–2026 <strong>SAMO.DEAR.SYRIAN (S.D.S™)</strong> — Syria, Damascus. All Rights Reserved.</p>
 </div>
 </footer>
 </main>
